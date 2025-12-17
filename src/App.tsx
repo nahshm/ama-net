@@ -7,6 +7,7 @@ import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { AuthProvider } from "@/contexts/AuthContext";
 import { AppLayout } from "@/components/layout/AppLayout";
 import { SidebarProvider } from "@/components/ui/sidebar";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import PrefixRouter from "@/components/routing/PrefixRouter";
 
 // Feature-based imports - Governance
@@ -64,6 +65,7 @@ const App = () => (
         <TooltipProvider>
           <Toaster />
           <Sonner />
+          <SpeedInsights />
           <SidebarProvider>
             <BrowserRouter>
               <OnboardingGuard>
